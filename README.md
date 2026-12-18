@@ -135,7 +135,7 @@ Found a bug or have an idea for Bruno?
 Feel free to open an issue or submit a pull request!
 
 ## PFP/Logo Credits
-![Pinterest](https://in.pinterest.com/pin/75364993757991647/)
+(https://in.pinterest.com/pin/75364993757991647/)
 
 ---
 
