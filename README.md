@@ -38,14 +38,6 @@ Built as part of Hack Club's Advent Day 4.
 - Slack Socket Mode integration.
 - Hosted on Hack Club Nest.
 
-## What's next?
-
-- [ ] Organiser-only `/announcement` command.
-- [ ] Weekly progress check-ins.
-- [ ] Project pledges.
-- [ ] Interactive FAQ.
-- [ ] Commitment progress tracking.
-- [ ] Milestone celebrations.
 
 ## Tech Stack
 
@@ -81,8 +73,6 @@ SLACK_SIGNING_SECRET=your-signing-secret
 CHANNEL_ID=your-channel-id
 PORT=3000
 ```
-
-Never commit your `.env` file or share your Slack credentials.
 
 ### Slack App Setup
 
@@ -144,9 +134,8 @@ Found a bug or have an idea for Bruno?
 
 Feel free to open an issue or submit a pull request!
 
-## License
-
-MIT License.
+## PFP/Logo Credits
+![Pinterest](https://in.pinterest.com/pin/75364993757991647/)
 
 ---
 
