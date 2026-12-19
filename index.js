@@ -39,7 +39,7 @@ start().catch(console.error);
 
 const adminId = process.env.ADMIN_USER_ID;
 
-app.command("/announcement", async ({ command, ack, client, respond }) => {
+app.command("/bruno-announce", async ({ command, ack, client, respond }) => {
     await ack();
 
     if (command.user_id !== adminId) {
